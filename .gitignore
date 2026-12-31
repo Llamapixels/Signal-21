@@ -1,0 +1,12 @@
+# Built files. The finished mod is under Releases.
+build/
+dist/Signal21.asi
+release/*.zip
+__pycache__/
+
+# Settings and career
+Signal21.ini*
+
+# One-off scripts and pictures from testing on one PC
+test/game/
+preview/

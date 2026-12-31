@@ -1,0 +1,73 @@
+CREDITS - Signal 21
+===================
+
+Not affiliated with or endorsed by Rockstar Games, Take-Two or any real police
+department. No game files are included.
+
+Signal21.asi contains or is based on work by others. Thank you!
+
+ViceHook by Ethan Aldrich (MIT)
+    https://github.com/0x000NULL/vicehook
+    The plugin SDK this mod is built with.
+
+VISE by letilav0 (MIT)
+    https://github.com/letilav0/VISE
+    Research on the game's animations and ped outfits, the code patterns that
+    find the outfit lists, and the lists of police vehicle versions.
+
+Kerosene by ACDevkit and the Kerosene contributors (MIT)
+    https://github.com/ACDevkit/Kerosene
+    The lists of vehicle versions, as VISE ships them.
+
+ViceJobs by Picerus and the ViceJobs contributors (MIT)
+    https://github.com/PunkstaRR/ViceJobs (continued there as ViceLyfe; the
+    original page is gone)
+    The list of passers-by used as suspects.
+
+"GTA VI Landmarks Data" by gtadb.org and contributors (CC BY 4.0)
+    https://map.gtadb.org
+    https://creativecommons.org/licenses/by/4.0/
+    Store names and positions. Changed: reduced to stores, some names
+    shortened, converted to C++.
+
+GTA VI NativeDB from ScriptHook VI by modpapi (CC BY 4.0)
+    https://creativecommons.org/licenses/by/4.0/
+    Function names, through the ViceHook SDK. Changed: converted to C++ by
+    ViceHook.
+
+Kokoro by hexgrad (Apache 2.0)
+    https://github.com/hexgrad/kokoro
+    The speech model the radio voices were made with. The model itself is not
+    included.
+
+Leonida Dispatch by Fritix8477 (GPL-3.0)
+    https://github.com/Fritix8477/leonida-dispatch
+    Studied for facts about the game, such as where the stations are. None of
+    its code, art or sound is in this mod.
+
+
+The MIT License, for the four projects marked MIT above
+-------------------------------------------------------
+
+Copyright (c) 2026 Ethan Aldrich (ViceHook)
+Copyright (c) 2026 letilav0 (VISE)
+Copyright (c) 2026 ACDevkit and the Kerosene contributors
+Copyright (c) 2026 ViceJobs contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
